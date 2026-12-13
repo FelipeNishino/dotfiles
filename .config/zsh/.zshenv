@@ -26,8 +26,14 @@ export XDG_CACHE_HOME="$HOME/.cache"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 
+export USERSCRIPTS="$XDG_CONFIG_HOME/user/scripts"
+
 export SSL_CERT_DIR=$HOME/.aspnet/dev-certs/trust:/etc/ssl/certs
+# Android Dev
 export ANDROID_USER_HOME="$XDG_DATA_HOME"/android
+export CAPACITOR_ANDROID_STUDIO_PATH="/opt/android-studio/bin/studio.sh"
+export GRADLE_USER_HOME="$XDG_DATA_HOME"/gradle
+
 export AWS_SHARED_CREDENTIALS_FILE="$XDG_CONFIG_HOME"/aws/credentials
 export AWS_CONFIG_FILE="$XDG_CONFIG_HOME"/aws/config
 export CARGO_HOME="$XDG_DATA_HOME"/cargo
@@ -49,7 +55,8 @@ export MAVEN_ARGS="--settings $XDG_CONFIG_HOME/maven/settings.xml"
 
 # NPM
 export NPM_CONFIG_USERCONFIG=$XDG_CONFIG_HOME/npm/npmrc
-export npm_config_prefix="$HOME/.local"
+# Incompatible with nvm
+# export npm_config_prefix="$HOME/.local"
 
 export NUGET_PACKAGES="$XDG_CACHE_HOME"/NuGetPackages
 export NVM_DIR="$XDG_DATA_HOME"/nvm 

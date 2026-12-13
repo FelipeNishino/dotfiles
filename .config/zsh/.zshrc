@@ -12,6 +12,7 @@ ZSH_AUTOSUGGEST_HIGHLIGHT_STYLE="fg=8"
 
 # User variables
 ZSH_ALIASES_DIR="$ZDOTDIR/aliases"
+ZSH_FUNCTIONS_DIR="$ZDOTDIR/functions"
 ZSH_PROMPTS_DIR="$ZDOTDIR/prompts"
 ZSH_THEMES_DIR="$ZDOTDIR/themes"
 
@@ -136,6 +137,13 @@ bindkey              '^I' menu-select-wrap
 bindkey "$terminfo[kcbt]" menu-select-wrap
 bindkey -M menuselect              '^I'         menu-complete
 bindkey -M menuselect "$terminfo[kcbt]" reverse-menu-complete
+
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+# Functions
+# =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+
+source "$ZSH_FUNCTIONS_DIR/common.zsh"
+source "$ZSH_FUNCTIONS_DIR/$(hostname).zsh"
 
 # =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 # Aliases
