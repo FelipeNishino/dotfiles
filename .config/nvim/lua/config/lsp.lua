@@ -19,6 +19,11 @@ vim.api.nvim_create_autocmd('LspAttach', {
     end,
 })
 
+-- Apparently not working, should show inferred type hints
+vim.keymap.set( "n", "<leader>lh", function()
+        vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled()) end,
+        { desc = "Hints toggle", buf = bufnr })
+
 vim.diagnostic.config({
     virtual_lines = {
         current_line = true

@@ -27,8 +27,10 @@ vim.keymap.set({ "n", "v" }, "<leader>d", [["_d]])
 -- vim.keymap.set("n", "Q", "<nop>")
 -- Create a new tmux session
 -- vim.keymap.set("n", "<C-f>", "<cmd>silent !tmux neww tmux-sessionizer<CR>")
--- Format file
-vim.keymap.set("n", "<leader>f", vim.lsp.buf.format)
+-- Format file with = (indentation only)
+vim.keymap.set("n", "==", [[gg=G]])
+-- Format file with lsp (Disabled because of conform.nvim)
+-- vim.keymap.set("n", "<leader>f", vim.lsp.buf.format)
 
 -- Quickfix navigation
 vim.keymap.set("n", "<C-k>", "<cmd>cnext<CR>zz")
@@ -47,7 +49,7 @@ vim.keymap.set("n", "<leader>x", "<cmd>!chmod +x %<CR>", { silent = true })
 -- Balanced symbols by Adriano_Pinaffo at
 -- Close brackets automatically, with return
 vim.keymap.set("i", "{<CR>", "{<cr>}<C-O><S-O>")
-vim.keymap.set("i", "(<CR>", "(<cr>}<c-o><s-o>")
+vim.keymap.set("i", "(<CR>", "(<cr>)<c-o><s-o>")
 vim.keymap.set("i", "[<CR>", "[<cr>]<c-o><s-o>")
 -- Close brackets without return
 vim.keymap.set("i", "(", "()<left>")
@@ -90,4 +92,3 @@ vim.keymap.set("i", "`<Tab>", "``")
 -- vim.keymap.set("v", "<C-S-9>", "<Esc>`<i(<Esc>`>a<right>)<Esc>")
 -- vim.keymap.set("v", "<C-{>", "<Esc>`<i{<Esc>`>a<right>}<Esc>")
 -- vim.keymap.set("v", "<C-[>", "<Esc>`<i[<Esc>`>a<right>]<Esc>")
-
